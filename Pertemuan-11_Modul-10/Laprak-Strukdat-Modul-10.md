@@ -717,7 +717,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-10_Modul-10/Output/output-1.png?raw=true)
+![Screenshot Output Unguided 1_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-11_Modul-10/Output/output-unguided-1.png?raw=true)
 
 Program ini berfungsi untuk mengimplementasikan ADT Binary Search Tree (BST) berbasis pointer (*linked list*) dengan penunjuk `left` dan `right` pada setiap simpulnya. Secara cara kerjanya, fungsi `insertNode` menyisipkan data secara rekursif dengan meletakkan nilai yang lebih kecil ke cabang kiri dan nilai yang lebih besar ke cabang kanan, serta otomatis mengabaikan data duplikat (seperti angka `6` yang dimasukkan dua kali). Selain menyediakan fungsi pencarian rekursif `findNode`, program menampilkan seluruh isi pohon menggunakan traversal `printInorder` (kiri $\rightarrow$ root $\rightarrow$ kanan) sehingga menghasilkan deretan angka terurut dari kecil ke besar (`1 - 2 - 3 - 4 - 5 - 6 - 7 -`).
 
@@ -866,7 +866,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-10_Modul-10/Output/output-2.png?raw=true)
+![Screenshot Output Unguided 2_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-11_Modul-10/Output/output-unguided-2.png?raw=true)
 
 Program ini merupakan pengembangan dari ADT BST sebelumnya dengan menambahkan tiga fungsi analisis berbasis rekursif. Secara cara kerjanya, `hitungJumlahNode` menjumlahkan setiap simpul yang dikunjungi pada cabang kiri dan kanan hingga menghasilkan total `7` node, `hitungTotalInfo` mengakumulasikan seluruh nilai `info` pada setiap simpul mulai dari nilai `start` hingga menghasilkan total `28`, sedangkan `hitungKedalaman` menelusuri setiap cabang dengan menaikkan level (`start + 1`) lalu membandingkan cabang kiri dan kanan untuk mengembalikan jalur terdalam, yaitu `5`.
 
@@ -1023,7 +1023,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-10_Modul-10/Output/output-3.png?raw=true)
+![Screenshot Output Unguided 3_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-11_Modul-10/Output/output-unguided-3.png?raw=true)
 
 Program ini melengkapi ADT Binary Search Tree dengan menambahkan dua metode penelusuran rekursif, yaitu `printPreorder` dan `printPostorder`, untuk menelusuri struktur pohon yang dibentuk sesuai ilustrasi modul (dengan `6` sebagai *root*). Secara cara kerjanya, `printPreorder` mencetak nilai simpul saat ini terlebih dahulu sebelum menelusuri cabang kiri dan kanan (`6 - 4 - 2 - 1 - 3 - 5 - 7 -`), sedangkan `printPostorder` menuntaskan penelusuran cabang kiri dan kanan terlebih dahulu baru mencetak simpul induknya di akhir (`1 - 3 - 2 - 5 - 4 - 7 - 6 -`).
 
