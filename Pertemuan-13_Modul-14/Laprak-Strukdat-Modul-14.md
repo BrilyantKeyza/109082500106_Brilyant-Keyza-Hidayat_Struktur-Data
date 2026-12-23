@@ -410,7 +410,7 @@ int main()
 }
 ```
 
-Program guided ini berfungsi untuk mengimplementasikan struktur data **Undirected Graph** berbasis *Adjacency List* (*Multi Linked List*) yang menyimpan simpul bertipe `char`. Cara kerjanya dimulai dari penambahan enam simpul (`A` hingga `F`) menggunakan `InsertNode` (*insert last*) dan penyambungan dua arah menggunakan `ConnectNode` (*insert first* pada list *edge*). Program ini juga mendemonstrasikan penelusuran **BFS** menggunakan `<queue>`, penelusuran **DFS** menggunakan `<stack>` (dengan pemanggilan `ResetVisited` di awal agar status kunjungan kembali bersih), serta penghapusan simpul secara aman lewat `DeleteNode` yang terlebih dahulu memutus seluruh sisi masuk (*incoming edges*) dan menghapus seluruh sisi keluar (*outgoing edges*) sebelum simpul dihapus dari memori.
+Program ini berfungsi untuk mengimplementasikan struktur data Undirected Graph berbasis *Adjacency List* (*Multi Linked List*) yang menyimpan simpul bertipe `char`. Cara kerjanya dimulai dari penambahan enam simpul (`A` hingga `F`) menggunakan `InsertNode` (*insert last*) dan penyambungan dua arah menggunakan `ConnectNode` (*insert first* pada list *edge*). Program ini juga mendemonstrasikan penelusuran BFS menggunakan `<queue>`, penelusuran DFS menggunakan `<stack>` (dengan pemanggilan `ResetVisited` di awal agar status kunjungan kembali bersih), serta penghapusan simpul secara aman lewat `DeleteNode` yang terlebih dahulu memutus seluruh sisi masuk (*incoming edges*) dan menghapus seluruh sisi keluar (*outgoing edges*) sebelum simpul dihapus dari memori.
 
 ## Unguided
 
@@ -618,11 +618,12 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-14_Modul-14/Output/output-1.png?raw=true)
+![Screenshot Output Unguided 1_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-13_Modul-14/Output/output-unguided-1.png?raw=true)
 
-Program ini mengimplementasikan ADT **Undirected Graph** berbasis *Multi Linked List* untuk memodelkan ilustrasi graph `A` sampai `H` pada modul. Secara cara kerjanya, `CreateGraph` menginisialisasi graph kosong, lalu `InsertNode` menambahkan delapan simpul secara berurutan di akhir list utama. Prosedur `ConnectNode` menerima langsung dua pointer alamat simpul (`adrNode`) dan menyisipkan *edge* dua arah di bagian akhir (*insert last*) agar urutan simpul tetangga tersusun rapi dari kiri ke kanan sebelum ditampilkan seluruhnya oleh `PrintInfoGraph`.
+Program ini mengimplementasikan ADT Undirected Graph berbasis Multi Linked List untuk memodelkan ilustrasi graph `A` sampai `H` pada modul. Secara cara kerjanya, `CreateGraph` menginisialisasi graph kosong, lalu `InsertNode` menambahkan delapan simpul secara berurutan di akhir list utama. Prosedur `ConnectNode` menerima langsung dua pointer alamat simpul (`adrNode`) dan menyisipkan *edge* dua arah di bagian akhir (*insert last*) agar urutan simpul tetangga tersusun rapi dari kiri ke kanan sebelum ditampilkan seluruhnya oleh `PrintInfoGraph`.
 
-### 2. Buatlah prosedur untuk menampilkan hasil penelusuran DFS (`PrintDFS(Graph G, adrNode N)`).
+### 2. Buatlah prosedur untuk menampilkan hasil penelusuran DFS 
+### prosedur PrintDFS (Graph G, adrNode N);
 
 #### graph.h
 ```C++
@@ -837,9 +838,9 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-14_Modul-14/Output/output-2.png?raw=true)
+![Screenshot Output Unguided 2_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-13_Modul-14/Output/output-unguided-2.png?raw=true)
 
-Program ini mengembangkan ADT Graph sebelumnya dengan menambahkan fitur penelusuran **Depth First Search (DFS)** secara rekursif. Sebelum kunjungan dimulai, prosedur `PrintDFS` memanggil `ResetVisited` untuk mengembalikan seluruh penanda `visited` menjadi `0`. Selanjutnya fungsi `DFS` menandai simpul aktif sebagai sudah dikunjungi, mencetak nilainya, lalu langsung menelusuri tetangga pertama yang belum dikunjungi sedalam mungkin sebelum mundur ke cabang lain, sehingga dari simpul awal `A` diperoleh urutan `A B D H E F C G`.
+Program ini mengembangkan ADT Graph sebelumnya dengan menambahkan fitur penelusuran Depth First Search (DFS) secara rekursif. Sebelum kunjungan dimulai, prosedur `PrintDFS` memanggil `ResetVisited` untuk mengembalikan seluruh penanda `visited` menjadi `0`. Selanjutnya fungsi `DFS` menandai simpul aktif sebagai sudah dikunjungi, mencetak nilainya, lalu langsung menelusuri tetangga pertama yang belum dikunjungi sedalam mungkin sebelum mundur ke cabang lain, sehingga dari simpul awal `A` diperoleh urutan `A B D H E F C G`.
 
 ### 3. Buatlah prosedur untuk menampilkan hasil penelusuran BFS (`PrintBFS(Graph G, adrNode N)`).
 
@@ -1085,9 +1086,9 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-14_Modul-14/Output/output-3.png?raw=true)
+![Screenshot Output Unguided 3_1](https://github.com/BrilyantKeyza/109082500106_Brilyant-Keyza-Hidayat_Struktur-Data/blob/main/Pertemuan-13_Modul-14/Output/output-unguided-3.png?raw=true)
 
-Program ini melengkapi ADT Graph dengan menambahkan prosedur penelusuran **Breadth First Search (BFS)** menggunakan antrean `queue<adrNode>` dari pustaka `<queue>`. Setelah status `visited` di-reset menjadi `0`, simpul awal ditandai dan dimasukkan ke antrean; pada setiap iterasi, simpul terdepan dikeluarkan (`pop`) untuk dicetak dan seluruh tetangganya yang belum dikunjungi langsung ditandai lalu dimasukkan ke belakang antrean (`push`). Mekanisme FIFO ini memastikan penelusuran berjalan melebar per tingkat kedalaman dari kiri ke kanan, menghasilkan urutan `A B C D E F G H`.
+Program ini melengkapi ADT Graph dengan menambahkan prosedur penelusuran Breadth First Search (BFS) menggunakan antrean `queue<adrNode>` dari pustaka `<queue>`. Setelah status `visited` di-reset menjadi `0`, simpul awal ditandai dan dimasukkan ke antrean; pada setiap iterasi, simpul terdepan dikeluarkan (`pop`) untuk dicetak dan seluruh tetangganya yang belum dikunjungi langsung ditandai lalu dimasukkan ke belakang antrean (`push`). Mekanisme FIFO ini memastikan penelusuran berjalan melebar per tingkat kedalaman dari kiri ke kanan, menghasilkan urutan `A B C D E F G H`.
 
 ## Kesimpulan
 Kesimpulannya pada praktikum Modul 14, struktur data **Graph** mampu memodelkan hubungan kompleks antar objek secara bebas—baik berarah (*directed*) maupun tidak berarah (*undirected*)—menggunakan kumpulan simpul (*vertex*) dan penghubung (*edge*). Representasi **Adjacency List** berbasis *Multi Linked List* terbukti sangat dinamis karena memungkinkan penambahan dan penghapusan simpul maupun koneksi secara fleksibel, meskipun penghapusan simpul menuntut kehati-hatian ekstra untuk memutus seluruh sisi masuk dan sisi keluarnya terlebih dahulu agar tidak meninggalkan pointer liar maupun kebocoran memori. Melalui pengerjaan *guided* dan *unguided*, materi ini sekaligus memadukan konsep struktur data dari modul-modul sebelumnya, yaitu pemanfaatan `visited` bersama **Queue (FIFO)** pada penelusuran melebar **BFS** dan **Stack (LIFO)** maupun **rekursif** pada penelusuran mendalam **DFS** untuk menjelajahi seluruh isi graph dengan aman dan akurat.
@@ -1095,5 +1096,5 @@ Kesimpulannya pada praktikum Modul 14, struktur data **Graph** mampu memodelkan 
 ## Referensi
 [1] Prasetyo, T. B., Sintiari, N. L. D., & Telaumbanua, K. (2026). Analisis Komparatif Pola Traversal BFS dan DFS pada Graf Jaringan Jalan Nyata untuk Sistem Distribusi Kurir. *Jurnal Sifo Mikroskil (JSM)*, 27(1), 127-146. https://doi.org/10.55601/jsm.v27i1.1941
 <br>[2] Triase. (2020). Diktat Edisi Revisi : STRUKTUR DATA. Medan: Universitas Islam Negeri Sumatera Utara.
-<br>[3] Modul 14: GRAPH. Modul Praktikum Struktur Data.
+<br>[3] Modul 14: GRAPH. Modul Praktikum Struktur Data(Referensi Modul).
 <br>
